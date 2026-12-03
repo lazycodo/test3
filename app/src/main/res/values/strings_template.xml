@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="empty_title">Your app starts here</string>
+    <string name="empty_subtitle">This is a real Kotlin + XML project. Ask the agent to change it, then build it in the cloud.</string>
+    <string name="empty_action">Say hello</string>
+    <string name="empty_toast">Hello from your new app 👋</string>
+</resources>
