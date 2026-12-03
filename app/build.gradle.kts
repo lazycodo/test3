@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.toji.test3.app"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.toji.test3.app"
